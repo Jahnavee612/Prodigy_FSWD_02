@@ -43,7 +43,6 @@ employee-management-system/
 └── README.md
 ```
 
-*Note: Adjust the folder structure above if your actual backend files use different folder names.*
 
 ## Getting Started
 
